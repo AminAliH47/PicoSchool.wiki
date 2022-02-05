@@ -10,6 +10,26 @@ Welcome to the PicoSchool wiki!
 In this simple tutorial you'll learn how to use PicoSchool features
 </p>
 
-<h4>
+<h3>
 ⚙️ The main features of PicoSchool
-</h4>
+</h3>
+<ul>
+  <li>
+    Events calendar
+  </li>
+  <li>
+    Online quiz
+  </li>
+  <li>
+    Poll system
+  </li>
+  <li>
+    Online attendance system
+  </li>
+  <li>
+    Notice box
+  </li>
+  <li>
+    Show homework
+  </li>
+</ul>
