@@ -32,4 +32,14 @@ In this simple tutorial you'll learn how to use PicoSchool features
   <li>
     Show homework
   </li>
+  <li>
+    Get a resume (Soon)
+  </li>
+  <li>
+    Financial system (Soon)
+  </li>
 </ul>
+
+<p>
+If you have not yet configured the project, Read this <a href="https://github.com/AminAliH47/PicoSchool#%EF%B8%8F-config-the-project">quick tutorial</a>
+</p>
