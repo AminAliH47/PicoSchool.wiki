@@ -4,6 +4,3 @@
 <br>
 
 <h5>In this simple tutorial you'll learn how to use PicoSchool abilities</h5>
-
-* test
-* test
