@@ -1,9 +1,17 @@
-<h3>
-⚙️ Config Site setting
-</h3>
+### ⚙️ Config Site setting
+
 First of all you should config the site setting for your **school**. <br>
 So go to `http://127.0.0.1:8002/pico-school/main/sitesetting/add/`, then create a site setting in main panel.
 
-<br>
-<br>
 <img src="https://s21.picofile.com/file/8447443600/1.png" alt="PicoSchool" width="50%">
+
+
+***
+### ⚙️ Config Grade and Major
+##### 🗒 Grade: مقطع
+##### 🗒 Major: رشته 
+
+After configuring the site settings, it is time to configure the Grade and Major.
+> If your school does not have a major, you can leave the major blank
+
+<img src="https://s20.picofile.com/file/8447443992/2.png" alt="PicoSchool" width="50%">
