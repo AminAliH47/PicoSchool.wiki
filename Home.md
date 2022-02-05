@@ -1,7 +1,7 @@
 <p align="center">
 <img src="https://s20.picofile.com/file/8447413126/picoschool.png" alt="PicoSchool" width="35%">
-</p>
 <h3>Welcome to the PicoSchool wiki!</h3>
+</p>
 <hr>
 <br>
 
