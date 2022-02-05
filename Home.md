@@ -6,4 +6,6 @@ Welcome to the PicoSchool wiki!
 </p>
 <hr>
 
+<p align="center" style="font-weight: 600;">
 <h5>In this simple tutorial you'll learn how to use PicoSchool abilities</h5>
+</p>
