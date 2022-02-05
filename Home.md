@@ -7,5 +7,9 @@ Welcome to the PicoSchool wiki!
 <hr>
 
 <p align="center" style="font-weight: 600;">
-<h5>In this simple tutorial you'll learn how to use PicoSchool features</h5>
+In this simple tutorial you'll learn how to use PicoSchool features
 </p>
+
+<h4>
+⚙️ The main features of PicoSchool
+</h4>
