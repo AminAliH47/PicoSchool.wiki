@@ -14,4 +14,4 @@ So go to `http://127.0.0.1:8002/pico-school/main/sitesetting/add/`, then create 
 After configuring the site settings, it is time to configure the Grade and Major.
 > If your school does not have a major, you can leave the major blank
 
-<img src="https://s20.picofile.com/file/8447443992/2.png" alt="PicoSchool" width="50%">
+<img src="https://drive.google.com/uc?id=1_7UoS5CHCkp-VjlC2mr8EDUmH85L_KJv&export=download" alt="PicoSchool" width="50%">
