@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://s20.picofile.com/file/8447413126/picoschool.png" alt="PicoSchool" width="35%">
+<img src="https://drive.google.com/file/d/1l0UgJnhzc0ODHFWx4zOkGRWpei1v9hZY/view?usp=sharing" alt="PicoSchool" width="35%">
 </p>
 <p align="center">
 Welcome to the PicoSchool wiki!
