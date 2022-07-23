@@ -1,28 +1,29 @@
-### ⚙️ Config Site setting
+<div dir="rtl">
 
-First of all, you should config the site setting for your **school**. <br>
-So go to `http://127.0.0.1:8002/pico-school/main/sitesetting/add/`, then create a site setting in the main panel.
+### ⚙️ پیکربندی تنظیمات سایت
+
+اول از همه، شما باید تنظیمات سایت برای **مدرسه** خود را پیکربندی کنید. <br>
+پس به `http://127.0.0.1:8002/pico-school/main/sitesetting/add` برید، سپس یک تنظیمات سایت در پنل اصلی بسازید.
 
 <img src="https://drive.google.com/uc?id=1-bh8k9xTr2x43QXyP7an6QONzJl-bOcn&export=download" alt="PicoSchool" width="50%">
 
 
 ***
-### ⚙️ Config Grade and Major
-##### 🗒 Grade: مقطع
-##### 🗒 Major: رشته 
+### ⚙️ پیکربندی مقطع و رشته
 
-After configuring the site settings, it is time to configure the Grade and Major.
-> If your school does not have a major, you can leave the major blank
+بعد از پیکربندی تنظیمات سایت، زمان به پیکربندی مقطع و رشته رسیده است.
+> اگر مدرسه شما رشته تحصیلی ندارد، می‌توانید رشته را خالی بگذارید
 
 <img src="https://drive.google.com/uc?id=1_7UoS5CHCkp-VjlC2mr8EDUmH85L_KJv&export=download" alt="PicoSchool" width="50%">
 
 
 ***
-### ⚙️ Config Books and Classrooms
-##### 🗒 Books: کتاب ها
-##### 🗒 Classrooms: کلاس ها
+### ⚙️ پیکربندی کتاب ها و کلاس ها
 
-After configuring Grade and Major, it is time to configure the Books and Classrooms.
-> First you need to add school books then build school classrooms.
+بعد از پیکربندی مقطع و رشته تحصیلی، نوبت پیکربندی کتاب ها و کلاس ها رسیده است.
+> ابتدا شما باید کتاب های درسی مدرسه خود را اضافه و سپس کلاس های خود را بسازید.
 
 <img src="https://drive.google.com/uc?id=1_7UoS5CHCkp-VjlC2mr8EDUmH85L_KJv&export=download" alt="PicoSchool" width="50%">
+
+
+</div>
